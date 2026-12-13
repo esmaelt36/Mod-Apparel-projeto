@@ -1,0 +1,614 @@
+
+<!doctype html>
+<html lang="pt">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="MOD Apparel — designs digitais exclusivos de vestuário acompanhados de Tech Packs.">
+  <meta name="theme-color" content="#171717">
+
+  <title>MOD Apparel — Exclusive Digital Designs</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="announcement-bar">
+    <span>EXCLUSIVE DIGITAL GARMENT DESIGNS</span>
+    <span class="announcement-divider">—</span>
+    <span>ONE DESIGN. ONE OWNER.</span>
+  </div>
+
+  <header class="site-header">
+
+    <a href="#inicio" class="brand" aria-label="MOD Apparel - início">
+      <span class="brand-name">MOD</span>
+      <span class="brand-subtitle">APPAREL</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#catalogo">CATÁLOGO</a>
+      <a href="#como-funciona">COMO FUNCIONA</a>
+      <a href="#techpack">TECH PACKS</a>
+      <a href="#sobre">SOBRE</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="text-button" id="account-button">ENTRAR</button>
+      <a href="#catalogo" class="header-button">EXPLORAR DESIGNS <span>↗</span></a>
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- HERO / APRESENTAÇÃO PRINCIPAL -->
+
+    <section class="hero" id="inicio">
+
+      <div class="hero-content">
+
+        <span class="eyebrow">MOD APPAREL — DIGITAL DESIGN STUDIO</span>
+
+        <h1>Your next collection <span>starts here.</span></h1>
+
+        <p class="hero-description">
+          Designs originais de vestuário, acompanhados dos respetivos Tech Packs.
+          Uma proposta exclusiva para desenvolver a tua próxima coleção.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#catalogo" class="button-primary">EXPLORAR DESIGNS <span>↗</span></a>
+          <a href="#como-funciona" class="button-secondary">COMO FUNCIONA</a>
+        </div>
+
+        <div class="hero-bottom-info">
+          <span>ORIGINAL DESIGNS</span>
+          <span>TECHNICAL DOCUMENTATION</span>
+          <span>EXCLUSIVE SALES</span>
+        </div>
+
+      </div>
+
+      <!-- DESTAQUE DO MOD / 001 - JOHNNY -->
+
+      <div class="hero-visual" aria-label="MOD 001 — Johnny Layered Graphic Tee">
+
+        <div class="visual-top">
+          <span>MOD / DESIGN 001</span>
+          <span>DESIGN PREVIEW</span>
+        </div>
+
+        <div class="visual-placeholder hero-design-preview">
+
+          <img
+            src="/images/products/johnny.svg"
+            alt="MOD 001 — Johnny Layered Graphic Tee"
+            class="hero-design-image"
+          >
+
+        </div>
+
+        <div class="visual-bottom">
+          <span>ORIGINAL DESIGN</span>
+          <span>EXCLUSIVE</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- VALORES DA MARCA -->
+
+    <section class="value-strip">
+      <div>01 <span>DESIGN</span></div>
+      <div>01 <span>BUYER</span></div>
+      <div>01 <span>TECH PACK</span></div>
+      <div class="value-highlight">100% EXCLUSIVE</div>
+    </section>
+
+    <!-- CATÁLOGO -->
+
+    <section class="catalog-section section" id="catalogo">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="eyebrow">DISCOVER MOD</span>
+          <h2>Explore our designs<span>.</span></h2>
+          <p>
+            Designs de vestuário desenvolvidos para marcas e criadores
+            que procuram originalidade.
+          </p>
+        </div>
+
+        <span class="section-index">01 / CATALOGUE</span>
+
+      </div>
+
+      <div class="catalog-tools">
+
+        <div class="category-filters" aria-label="Filtrar por categoria">
+
+          <button class="filter-button active" data-filter="all">TODOS</button>
+          <button class="filter-button" data-filter="tops">TOPS</button>
+          <button class="filter-button" data-filter="bottoms">BOTTOMS</button>
+          <button class="filter-button" data-filter="outerwear">OUTERWEAR</button>
+
+        </div>
+
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="product-search"
+            placeholder="Pesquisar designs..."
+            aria-label="Pesquisar designs"
+          >
+        </label>
+
+      </div>
+
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+      <p class="catalog-note" id="catalog-note">
+        Os cinco designs apresentados estão em preparação.
+        Os preços e Tech Packs definitivos serão adicionados
+        antes da abertura das vendas.
+      </p>
+
+    </section>
+
+    <!-- EXCLUSIVIDADE -->
+
+    <section class="exclusive-section">
+
+      <div class="exclusive-content">
+        <span class="eyebrow light-eyebrow">THE MOD PRINCIPLE</span>
+
+        <h2>One design.<br><span>One owner.</span></h2>
+
+        <p>
+          Cada design é disponibilizado para uma única compra.
+          Depois de adquirido, deixa de estar disponível para outros clientes.
+        </p>
+
+        <a href="#catalogo" class="exclusive-link">
+          DISCOVER EXCLUSIVE DESIGNS ↗
+        </a>
+      </div>
+
+      <div class="exclusive-number">
+        <span>01</span>
+        <p>EXCLUSIVE<br>OWNERSHIP</p>
+      </div>
+
+    </section>
+
+    <!-- COMO FUNCIONA -->
+
+    <section class="process-section section" id="como-funciona">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">THE PROCESS</span>
+          <h2>Simple by design<span>.</span></h2>
+          <p>
+            Encontra o design, consulta a informação técnica e adquire
+            uma proposta exclusiva.
+          </p>
+        </div>
+
+        <span class="section-index">02 / PROCESS</span>
+      </div>
+
+      <div class="process-grid">
+
+        <article class="process-card">
+          <span class="process-number">01</span>
+          <div class="process-icon">⌕</div>
+          <h3>Explore</h3>
+          <p>
+            Descobre os designs disponíveis no catálogo e encontra
+            uma proposta para a tua marca.
+          </p>
+        </article>
+
+        <article class="process-card">
+          <span class="process-number">02</span>
+          <div class="process-icon">▤</div>
+          <h3>Review</h3>
+          <p>
+            Consulta as características da peça e as informações
+            incluídas no Tech Pack.
+          </p>
+        </article>
+
+        <article class="process-card">
+          <span class="process-number">03</span>
+          <div class="process-icon">↗</div>
+          <h3>Acquire</h3>
+          <p>
+            Adquire o design e recebe os ficheiros digitais correspondentes.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- TECH PACK -->
+
+    <section class="techpack-section section" id="techpack">
+
+      <div class="techpack-visual">
+
+        <div class="document-top">
+          <span>MOD APPAREL</span>
+          <span>TECH PACK / EXAMPLE</span>
+        </div>
+
+        <div class="document-placeholder">
+          <span>TECH PACK</span>
+          <strong>TECHNICAL DOCUMENTATION</strong>
+          <p>Área reservada para uma pré-visualização real do documento.</p>
+        </div>
+
+        <div class="document-lines">
+          <span>GARMENT SPECIFICATION</span>
+          <span>MEASUREMENTS / MATERIALS</span>
+          <span>CONSTRUCTION / FINISHING</span>
+          <span>COMPONENTS / DETAILS</span>
+        </div>
+
+        <div class="document-footer">
+          <span>DESIGN DOCUMENTATION</span>
+          <span>MOD APPAREL</span>
+        </div>
+
+      </div>
+
+      <div class="techpack-content">
+
+        <span class="eyebrow">MORE THAN A DESIGN</span>
+
+        <h2>Design meets <span>technical detail.</span></h2>
+
+        <p>
+          Cada design é acompanhado do respetivo Tech Pack,
+          um documento técnico que ajuda a orientar o desenvolvimento
+          e a produção da peça.
+        </p>
+
+        <ul class="techpack-list">
+          <li><span>01</span> Desenhos técnicos</li>
+          <li><span>02</span> Tabela de medidas</li>
+          <li><span>03</span> Materiais e componentes</li>
+          <li><span>04</span> Costuras e acabamentos</li>
+        </ul>
+
+        <a href="#catalogo" class="text-link">EXPLORAR DESIGNS ↗</a>
+
+      </div>
+
+    </section>
+
+    <!-- CONTA -->
+
+    <section class="account-section section hidden" id="conta">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">MY MOD</span>
+          <h2>A minha conta<span>.</span></h2>
+          <p id="account-welcome">Gerir os teus dados e consultar as tuas compras.</p>
+        </div>
+
+        <button class="outline-button" id="logout-button">TERMINAR SESSÃO</button>
+      </div>
+
+      <div class="account-grid">
+
+        <div class="account-card">
+          <span class="eyebrow">PROFILE</span>
+          <h3>Dados da conta</h3>
+          <p id="account-email">—</p>
+          <p id="account-role">Cliente</p>
+        </div>
+
+        <div class="account-card account-purchases">
+          <span class="eyebrow">PURCHASE HISTORY</span>
+          <h3>Histórico de compras</h3>
+          <div id="purchase-history">
+            <p class="muted">As compras concluídas aparecerão aqui.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ADMINISTRAÇÃO -->
+
+    <section class="admin-section section hidden" id="administracao">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">MOD MANAGEMENT</span>
+          <h2>Administração<span>.</span></h2>
+          <p>Gerir o catálogo e a disponibilidade dos designs.</p>
+        </div>
+
+        <span class="section-index">PRIVATE AREA</span>
+      </div>
+
+      <div class="admin-grid">
+
+        <form id="add-product-form" class="admin-form">
+
+          <h3>Adicionar design</h3>
+
+          <label>
+            Código
+            <input name="code" required placeholder="MOD / 006">
+          </label>
+
+          <label>
+            Nome
+            <input name="name" required placeholder="Nome do design">
+          </label>
+
+          <label>
+            Categoria
+            <select name="category" required>
+              <option value="tops">Tops</option>
+              <option value="bottoms">Bottoms</option>
+              <option value="outerwear">Outerwear</option>
+            </select>
+          </label>
+
+          <label>
+            Preço (CVE)
+            <input name="price" type="number" min="0" step="1" required placeholder="0">
+          </label>
+
+          <label>
+            Descrição
+            <textarea name="description" rows="3" required></textarea>
+          </label>
+
+          <button class="button-primary" type="submit">GUARDAR DESIGN</button>
+
+          <p class="form-feedback" id="admin-feedback" role="status"></p>
+
+        </form>
+
+        <div class="admin-products">
+          <h3>Catálogo atual</h3>
+          <div id="admin-product-list">
+            <p class="muted">
+              A lista será carregada quando a base de dados estiver configurada.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SOBRE -->
+
+    <section class="about-section section" id="sobre">
+
+      <div class="about-label">
+        <span class="eyebrow">ABOUT MOD</span>
+        <span class="section-index">03 / OUR CONCEPT</span>
+      </div>
+
+      <div class="about-content">
+        <h2>Built for ideas.<br>Designed for creation.</h2>
+
+        <p>
+          O MOD Apparel nasce com o objetivo de facilitar o desenvolvimento
+          de peças de vestuário através de designs originais e documentação técnica.
+        </p>
+
+        <p>
+          Acreditamos que uma boa ideia merece uma base visual e técnica
+          que permita levá-la mais longe.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="faq-section section" id="faq">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">NEED TO KNOW</span>
+          <h2>Frequently asked questions<span>.</span></h2>
+        </div>
+
+        <span class="section-index">04 / FAQ</span>
+      </div>
+
+      <div class="faq-list">
+
+        <details>
+          <summary>O que estou a comprar no MOD Apparel?</summary>
+          <p>
+            Estás a adquirir um design digital de uma peça de vestuário
+            acompanhado do respetivo Tech Pack. Não estás a comprar uma peça física.
+          </p>
+        </details>
+
+        <details>
+          <summary>O que está incluído no Tech Pack?</summary>
+          <p>
+            Dependendo do design, poderá incluir desenhos técnicos, medidas,
+            materiais, componentes, costuras e acabamentos. O conteúdo exato
+            será indicado na página de cada produto.
+          </p>
+        </details>
+
+        <details>
+          <summary>Cada design é vendido mais de uma vez?</summary>
+          <p>
+            Não. Cada design é disponibilizado para uma única compra e,
+            depois de vendido, deixa de estar disponível para outros compradores.
+          </p>
+        </details>
+
+        <details>
+          <summary>Como recebo os ficheiros?</summary>
+          <p>
+            Após a confirmação do pagamento, os ficheiros digitais serão
+            disponibilizados ao comprador através da sua conta na plataforma.
+          </p>
+        </details>
+
+        <details>
+          <summary>O MOD Apparel produz as peças?</summary>
+          <p>
+            Não. O MOD Apparel disponibiliza designs digitais e documentação técnica.
+            A produção física é realizada pelo comprador através do fabricante escolhido.
+          </p>
+        </details>
+
+      </div>
+
+    </section>
+
+    <!-- CHAMADA FINAL -->
+
+    <section class="final-cta">
+      <span class="eyebrow light-eyebrow">MOD APPAREL</span>
+      <h2>Ready for your<br>next design?</h2>
+      <p>
+        Descobre designs originais e exclusivos para desenvolver a tua próxima peça.
+      </p>
+      <a href="#catalogo" class="button-light">EXPLORAR CATÁLOGO ↗</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <div class="footer-main">
+
+      <a href="#inicio" class="brand footer-brand">
+        <span class="brand-name">MOD</span>
+        <span class="brand-subtitle">APPAREL</span>
+      </a>
+
+      <p>Original digital designs.<br>Exclusive by nature.</p>
+
+      <div class="footer-links">
+        <a href="#catalogo">CATÁLOGO</a>
+        <a href="#sobre">SOBRE</a>
+        <a href="#faq">FAQ</a>
+        <a href="#inicio">VOLTAR AO TOPO ↑</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="current-year"></span> MOD APPAREL</span>
+      <span>DESIGNED FOR CREATION.</span>
+    </div>
+
+  </footer>
+
+  <!-- MODAL DO PRODUTO -->
+
+  <div class="modal" id="product-modal" aria-hidden="true">
+
+    <div class="modal-overlay" data-close-modal></div>
+
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+
+      <button class="modal-close" data-close-modal aria-label="Fechar">×</button>
+
+      <div id="modal-content"></div>
+
+    </div>
+
+  </div>
+
+  <!-- AUTENTICAÇÃO -->
+
+  <div class="modal" id="auth-modal" aria-hidden="true">
+
+    <div class="modal-overlay" data-close-auth></div>
+
+    <div class="modal-panel auth-panel" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+
+      <button class="modal-close" data-close-auth aria-label="Fechar">×</button>
+
+      <div class="auth-heading">
+        <span class="eyebrow">MOD APPAREL ACCOUNT</span>
+        <h2 id="auth-title">Entrar na tua conta</h2>
+        <p id="auth-description">Acede à tua conta para gerir as tuas compras.</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-mode="login">LOGIN</button>
+        <button class="auth-tab" data-auth-mode="register">CRIAR CONTA</button>
+      </div>
+
+      <form id="auth-form">
+
+        <div id="name-field" class="hidden">
+          <label>
+            Nome completo
+            <input name="fullName" autocomplete="name" placeholder="Nome completo">
+          </label>
+        </div>
+
+        <label>
+          Email
+          <input name="email" type="email" required autocomplete="email" placeholder="email@exemplo.com">
+        </label>
+
+        <label>
+          Palavra-passe
+          <input name="password" type="password" required minlength="8" autocomplete="current-password" placeholder="Mínimo de 8 caracteres">
+        </label>
+
+        <button class="button-primary auth-submit" type="submit" id="auth-submit">
+          ENTRAR
+        </button>
+
+        <p class="form-feedback" id="auth-feedback" role="status"></p>
+
+      </form>
+
+      <p class="auth-footnote">
+        A autenticação real fica ativa depois de ligares o teu projeto Supabase.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
